@@ -49,7 +49,7 @@ Sistem masa kıskacına bağlı iki kol ve üç mafsaldan oluşuyor. Mikrofonun 
 | `media/` | Animasyon videoları (`.mp4` ve orijinal `.wmv`) |
 | `rapor/` | Proje raporu (PDF ve DOCX) |
 
-`media/` klasöründe animasyonların `.mp4` sürümleri de var; GitHub'da tarayıcıda oynatılabilirler.
+[İlk animasyon](media/mic_animasyon_1.mp4) · [İkinci animasyon](media/mic_animasyon_2.mp4) · [Proje raporu (PDF)](rapor/Final%20Proje%20Raporu.pdf)
 
 ## Geliştirme fikirleri
 
