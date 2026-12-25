@@ -1,12 +1,14 @@
-# Hareketli Masaüstü Mikrofon Tutacağı
+# Masaya takılan mikrofon kolu
 
-Masaya sıkıştırılabilen, 3 mafsallı ve ayarlanabilir bir mikrofon standı. **Autodesk Inventor** ile 10 parça tek tek modellendi, montajda birleştirildi, malzemeler atandı ve çalışma prensibi animasyonla gösterildi.
+Bilgisayar Destekli Çizim dersinde masaya bir kıskaçla tutturulan mikrofon kolu tasarladım. Autodesk Inventor’da 10 parçayı ayrı ayrı çizdim. Sonra bunları montaj dosyasında birleştirip kolun hareketini iki animasyonda gösterdim.
 
 ![Mikrofon tutacağı, açık pozisyon](images/mic_open.jpg)
 
-## Tasarım
+[İlk animasyon](media/mic_animasyon_1.mp4) · [İkinci animasyon](media/mic_animasyon_2.mp4) · [Proje raporu (PDF)](rapor/Final%20Proje%20Raporu.pdf)
 
-Sistem masa kıskacına bağlı iki kol ve üç mafsaldan oluşuyor. Mikrofonun yönü, yüksekliği ve eğimi birbirinden bağımsız ayarlanabiliyor.
+## Neden üç mafsal kullandım?
+
+Mikrofonu yukarı kaldırdıktan sonra açısını da ayarlayabilmek istedim. Kolu masaya bağladığım noktada sağa sola dönebiliyor. Ortadaki mafsalla yüksekliği, en uçtakiyle mikrofonun eğimini ayarlıyorum.
 
 | Hareket | Nerede | Ne sağlıyor |
 |---|---|---|
@@ -35,11 +37,11 @@ Sistem masa kıskacına bağlı iki kol ve üç mafsaldan oluşuyor. Mikrofonun 
 | 9 | Mikrofon haznesi | Dış Ø46, iç Ø40, yükseklik 50 mm |
 | 10 | Uç mafsal | 20 × 30 mm gövde, Ø6 mm delik |
 
-**Malzeme:** Kıskaç, mil, kollar ve bağlantı vidaları yüksek mukavemet için çelik; mikrofon haznesi ve sıkıştırma pabucu ağırlığı azaltmak için plastik olarak atandı.
+Modelde kıskaç, mil, kollar ve bağlantı vidaları için çelik seçtim. Mikrofon haznesiyle sıkıştırma pabucuna da plastik malzeme atadım.
 
-## Kullanılan Inventor özellikleri
+## Montajı nasıl yaptım?
 
-`Sketch`, `Extrude`, `Extrude Cut`, `Revolve`, `Thread`, `Fillet`, Assembly constraint ve joint'leri (dönmeye izin veren / sabitleyen), malzeme atama, **Presentation** ile animasyon.
+Parçaları çizerken `Sketch`, `Extrude`, `Extrude Cut`, `Revolve`, `Thread` ve `Fillet` kullandım. Montajda hangi bağlantıların sabit kalacağını ve hangilerinin döneceğini belirledim. Animasyonları Inventor’ın `Presentation` bölümünde hazırladım.
 
 ## Dosyalar
 
@@ -49,15 +51,12 @@ Sistem masa kıskacına bağlı iki kol ve üç mafsaldan oluşuyor. Mikrofonun 
 | `media/` | Animasyon videoları (`.mp4` ve orijinal `.wmv`) |
 | `rapor/` | Proje raporu (PDF ve DOCX) |
 
-[İlk animasyon](media/mic_animasyon_1.mp4) · [İkinci animasyon](media/mic_animasyon_2.mp4) · [Proje raporu (PDF)](rapor/Final%20Proje%20Raporu.pdf)
+Montajı açmak için Autodesk Inventor gerekiyor. Sadece hareketi görmek istersen yukarıdaki MP4 dosyalarını indirebilirsin.
 
-## Geliştirme fikirleri
+## Bir sonraki çizimde neyi değiştirirdim?
 
-- Kolların dengede kalması için yay mekanizması
-- Mikrofon kablosu için kablo düzenleme klipsleri
+Kolların dengede kalması için bir yay mekanizması denemek ve kabloyu kol boyunca tutacak klipsler eklemek isterim.
 
 ## Ders
 
-Bilgisayar Destekli Çizim, Bursa Uludağ Üniversitesi TBMYO, Robotik ve Yapay Zeka (Nisan 2026).
-
-**Gereksinim:** Dosyaları açmak için Autodesk Inventor gerekir (öğrenci lisansı ücretsiz).
+Bilgisayar Destekli Çizim, Bursa Uludağ Üniversitesi TBMYO, Robotik ve Yapay Zekâ (Nisan 2026).
